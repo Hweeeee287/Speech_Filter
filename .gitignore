@@ -1,0 +1,28 @@
+# Môi trường & cache Python / IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.env
+venv/
+.venv/
+.conda/
+.ipynb_checkpoints/
+
+# Dataset gốc & dữ liệu đã tiền xử lý
+data/
+data_processed/
+ESC-50-master/
+LibriSpeech/
+*.tar.gz
+*.zip
+
+# File tạm sinh ra khi chạy web Flask / inference / thử nghiệm
+outputs/
+uploads/
+Saved files/
+/.wav
+
+# Model checkpoints (đưa best_crn_model.keras lên Google Drive hoặc GitHub Releases)
+checkpoints/*.keras
+checkpoints/*.h5
+checkpoints/*.pt
