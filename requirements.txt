@@ -1,0 +1,12 @@
+# Deep Learning & tính toán (Keras đi kèm trong TensorFlow)
+tensorflow
+numpy
+scipy
+
+# Xử lý âm thanh & trực quan hóa
+soundfile
+librosa
+matplotlib
+
+# Web demo (Flask)
+flask

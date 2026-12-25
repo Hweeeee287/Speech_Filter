@@ -39,14 +39,14 @@ Sau khi tải về và giải nén vào đúng vị trí khai báo trong `config
 Do trọng số mô hình có dung lượng **94 MB**, file này được loại trừ qua `.gitignore` và lưu trữ riêng:
 
 - **Tên file:** `best_crn_model.keras` (94 MB)
-- **Link tải:** *Dán link Google Drive (chế độ "Bất kỳ ai có đường liên kết") hoặc link GitHub Releases tại đây*
+- **Link tải:** https://drive.google.com/drive/folders/15qO9UQ_5MwK63eP0abg-TckY_sOle46K?hl=vi
 - **Vị trí lưu sau khi tải:** `checkpoints/best_crn_model.keras`
 
 ## 4. Cài đặt môi trường
 
 ```bash
 # 1. Clone dự án về máy
-git clone <url-repo-github-cua-ban>
+git clone https://github.com/Hweeeee287/Speech_Filter.git
 cd Speech_Filter
 
 # 2. Kích hoạt môi trường Python / Conda (ví dụ: deeplearning)
@@ -77,7 +77,7 @@ Sau khi khởi chạy `app.py`, mở địa chỉ hiển thị trên terminal (t
 
 ## 6. Kết quả đánh giá
 
-*(Điền kết quả đo thực tế trên tập kiểm thử không trùng tập huấn luyện.)*
+Hiện tại mô hình được kiểm thử định tính qua giao diện web Flask và cặp file mẫu `test_goc.wav` / `test_noisy.wav`. Việc đánh giá định lượng trên tập test tách biệt bằng các chỉ số SI-SNR, STOI và PESQ sẽ được bổ sung ở giai đoạn tiếp theo.
 
 | Trạng thái | SI-SNR (dB) | STOI | PESQ (wb) |
 | :--- | :---: | :---: | :---: |
