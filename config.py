@@ -1,17 +1,17 @@
 import argparse
 
 def get_parser():
-    parser = argparse.ArgumentParser(description='Phan biet loai hoa Iris')
-    parser.add_argument('--batch_size', default=32, type=int, help='batch size')
+    parser = argparse.ArgumentParser(description='Loc nhieu tieng noi bang mang CRN (Speech Enhancement)')
+    parser.add_argument('--batch_size', default=8, type=int, help='batch size')
     parser.add_argument('--lr', default=0.0001, type=float, help='learning rate init')
-    parser.add_argument('--drop_rate', default=0.5, type=float, help='Drop rate')
+    parser.add_argument('--drop_rate', default=0.5, type=float, help='Dropout rate')
     parser.add_argument('--weight_decay', default=1e-4, type=float, help='weight decay')
-    parser.add_argument('--epochs', type=int, default=500, help='number of total epochs to run')
-    parser.add_argument('--early_stop', type=int, default=50, help='number of total epochs to run')
+    parser.add_argument('--epochs', type=int, default=35, help='number of total epochs to run')
+    parser.add_argument('--early_stop', type=int, default=12, help='patience epochs for early stopping')
 
 
-    parser.add_argument('--speech_dir', default='./data/LibriSpeech', type=str, help='Thu muc chua file LibriSpeech')
-    parser.add_argument('--noise_dir', default='./data/ESC-50', type=str, help='Thu muc chua file ESC-50')
+    parser.add_argument('--speech_dir', default='./LibriSpeech', type=str, help='Thu muc chua file LibriSpeech')
+    parser.add_argument('--noise_dir', default='./ESC-50-master', type=str, help='Thu muc chua file ESC-50')
     parser.add_argument('--processed_noise_dir', default='./data_processed/noise_16k', type=str, help='Thu muc luu nhieu da chuyen ve 16kHz')
     parser.add_argument('--split_file', default='./dataset_split.json', type=str, help='File JSON luu danh sach train/val')
     parser.add_argument('--checkpoint_dir', default='./checkpoints', type=str, help='Thu muc luu trong so model')
@@ -23,5 +23,5 @@ def get_parser():
 
 
 
-    cfg = parser.parse_args()
+    cfg = parser.parse_known_args()
     return cfg
