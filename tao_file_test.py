@@ -27,6 +27,7 @@ if speech.ndim == 2:
     speech = np.mean(speech, axis=1)
 if noise.ndim == 2:
     noise = np.mean(noise, axis=1)
+    
 if n_sr != sr:
     gcd = math.gcd(n_sr, sr)
     noise = resample_poly(noise, sr // gcd, n_sr // gcd).astype(np.float32)
